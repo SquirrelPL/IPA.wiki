@@ -1,5 +1,4 @@
 ![](https://drive.google.com/file/d/1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt/view)
-<img src="https://drive.google.com/file/d/1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt/view">
 # IPA Docs
 
 ## <code> 📚 Getting Started</code>
