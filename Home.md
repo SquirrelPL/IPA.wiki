@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt/view?usp=sharing)
+![](https://drive.google.com/file/d/1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt/view)
 # IPA Docs
 
 ## <code> 📚 Getting Started</code>
