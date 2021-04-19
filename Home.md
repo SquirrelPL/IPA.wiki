@@ -2,4 +2,4 @@
 
 ## <code> 📚 Getting Started</code>
 * [Overview](https://github.com/SquirrelPL/IPA/wiki/Overview)
-* dwa
+* [Guide](https://github.com/SquirrelPL/IPA/wiki/Guide)
