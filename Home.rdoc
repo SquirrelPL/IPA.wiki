@@ -1,5 +1,0 @@
-= IPA Docs
-
-<code> 📚 Features </code>
-* IPda
-* dwa
