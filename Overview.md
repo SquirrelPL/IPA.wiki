@@ -14,4 +14,4 @@ IPA It is an application created by one person in the c# language to allow perso
 * Windows Forms App(.NET Framework 4.7.2)     
 * Language: C#
 
-## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://image.flaticon.com/icons/png/512/60/60577.png" width="250" /> 
+## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.clipartmax.com/png/middle/143-1430262_left-arrow-icon-arrow-icon.png" width="250" /> 
