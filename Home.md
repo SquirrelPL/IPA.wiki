@@ -1,5 +1,7 @@
-![IPA](https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt){ width=50% }
-# IPA Docs
+
+# IPA Docs <img src="https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt" width="20" />
+
+
 
 ## <code> 📚 Getting Started</code>
 Here you can find all you need to know about IPA app
@@ -12,3 +14,6 @@ Here you can find all you need to know about IPA app
             Here you will find a short and simple description of how the application works
 * ### <code>[Code Overview](https://github.com/SquirrelPL/IPA/wiki/Code-Overview):</code>
             Code Overview is the Code Overview what else you need?
+
+
+<div style="text-align:center"><img src="https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt" width="200" /></div>
