@@ -1,7 +1,7 @@
-## <code>How it works:</code>
+# <code>How it works:</code>
 IPA is an a application made with .NET WF framework which allows in easy way to create GUI  
 
-### <code>Here is where everything starts</code>
+## <code>Here is where everything starts</code>
 
 The framework itself is largely responsible for rendering as seen in <code>Application.EnableVisualStyles();</code> and <code>Application.SetCompatibleTextRenderingDefault(false);</code>
 ```cs
@@ -24,7 +24,7 @@ The framework itself is largely responsible for rendering as seen in <code>Appli
 * <code>Application.SetCompatibleTextRenderingDefault(false);</code> Sets the application-wide default for the UseCompatibleTextRendering property defined in some controls.
 * <code>Application.Run(new IPA());</code> Here is entry point to functionality of app
 
-### <b>Form1</b>
+## <b><code>Form1</code></b>
 
 ```cs
         public IPA()
@@ -34,7 +34,7 @@ The framework itself is largely responsible for rendering as seen in <code>Appli
 ```
 
 After <code>Application.Run(new IPA());</code> program goes to Main IPA class ("IPA") and perform <code>InitializeComponent();</code> function it goes to
-partial class of "IPA" where mostly code is generated based on GUI editor included in WF framework, this class is responsible for arrangment of GUI objects displayed.
+partial class of "IPA" where mostly code is generated based on GUI editor included in WF framework, this class is responsible for arrangment and look of GUI objects displayed.
 
 ### <code>Part of partial class code</code>
 ```cs
