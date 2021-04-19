@@ -1,6 +1,6 @@
 # **Overview** <img src="https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt" width="20" />
 
-<div align:center><img src="https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt" width="250" /></div> 
+<img src="https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt" width="250" />
 
 ### <code>Description:</code>
 
@@ -14,4 +14,4 @@ IPA It is an application created by one person in the c# language to allow perso
 * Windows Forms App(.NET Framework 4.7.2)     
 * Language: C#
 
-## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code>
+## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://image.flaticon.com/icons/png/512/60/60577.png" width="250" /> 
