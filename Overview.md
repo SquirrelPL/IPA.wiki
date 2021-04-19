@@ -1,3 +1,3 @@
 # **Overview**
 
-the application is designed to allow others to simply compute ip addresses
+the application was made to allow others to simply compute ip addresses
