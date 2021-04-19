@@ -11,9 +11,17 @@ It's the starting point where you can have 3 rows of inputs:
 and the ckeck box which tells us if we want to use the function VLSM.
 
 * In first line (ip) just write the ip you need to calculate.
-* In second line (mask) you need to fill it with the address you use like for example 255.255.255192 also you can fill it with simplified address such as /26 or just 26
-* In third line just write how many subnets you want or just left it with 1 if you dont want any subnets
+* In second line (mask) you need to fill it with the address you use like for example <code>255.255.255192</code> also you can fill it with simplified address such as <code>/26</code> or just <code>26</code>
+* In third line just write how many subnets you want or just left it with <code>1</code> if you dont want any subnets
+* Fourth input VLSM is the tool which allows you to calculate odd numbers of subnets
 
+<b>Lets Talk more about the VLSM function: </b>
+
+We know already what it does but you need to know how to use it.
+Remember that the VLSM Func. was build mainly for even subnets, this does not mean you can't use it other way
+but you have to know that IPA have "secret" function, well, app is ignoring mask whenever VLSM box is checked to
+avoid incorrect subnets, of course in output page on top you will see which mask he chose.
+ 
 
 
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
