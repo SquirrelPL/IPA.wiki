@@ -55,6 +55,9 @@ avoid incorrect subnets, of course in output page on top you will see which mask
 <b>VLSM window: </b>
 
 <img src="https://drive.google.com/uc?export=view&id=1PzuNfSFyDJTkHbSkFoBIqSLOWFlngCoU" width="300" /> 
+
+Here is were you can tell how many hosts, subnet needs to have by double clicking on number you can change value (from <code>1</code> to <code>999</code>)
+
  
 
 
