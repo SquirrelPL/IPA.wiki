@@ -19,6 +19,31 @@ and the ckeck box which tells us if we want to use the function VLSM.
 
 <img src="https://drive.google.com/uc?export=view&id=1-PJ6JUowlA4iwYhwS_sAcyo8oHzAjBiB" width="500" /> 
 
+### first look:
+Here a lot things to cover lets start with
+
+### <b>Top section: </b>
+
+here are three outputs all three are nothing but the input data you gave at the beginning
+
+### <b>Output section below: </b>
+
+Here are seven outputs:
+
+* Net address
+  * It is multiplication of ip by the mask in binary form
+* Broadcast address
+  * It is comparing the ip address with binary fragrances
+* Subnets
+  * Here you can choose subnet using arrows on the sides
+* First address
+  * It is the first addres in your network
+* Last address
+  * It is the last addres in your network
+* Hosts
+  * Here you can find number of avirable hosts in your network
+* Class
+  * Here is class of your ip address
 
 
 
