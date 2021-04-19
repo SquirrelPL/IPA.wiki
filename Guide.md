@@ -45,12 +45,6 @@ Here are seven outputs:
 * Class
   * Here is class of your ip address
 
-
-
-
-
-
-
 <b>Lets Talk more about the VLSM function: </b>
 
 We know already what it does but you need to know how to use it.
@@ -58,7 +52,9 @@ Remember that the VLSM Func. was build mainly for even subnets, this does not me
 but you have to know that IPA have "secret" function, well, app is ignoring mask whenever VLSM box is checked to
 avoid incorrect subnets, of course in output page on top you will see which mask he chose.
 
+<b>VLSM window: </b>
 
+<img src="https://drive.google.com/uc?export=view&id=1PzuNfSFyDJTkHbSkFoBIqSLOWFlngCoU" width="500" /> 
  
 
 
