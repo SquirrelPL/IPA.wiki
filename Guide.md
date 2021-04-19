@@ -8,7 +8,10 @@ It's the starting point where you can have 3 rows of inputs:
 * mask 
 * number of subnets
 
-and the ckeck box which tells us if we want to use the function VLSM
+and the ckeck box which tells us if we want to use the function VLSM.
+
+* In first line (ip) just write the ip you need to calculate.
+* In second line (mask) you need to fill it with the address you use like for example 255.255.255192 also you can fill it with simplified address such as /26 or just 26
 
 
 
