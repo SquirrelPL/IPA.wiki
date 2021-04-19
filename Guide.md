@@ -54,7 +54,7 @@ avoid incorrect subnets, of course in output page on top you will see which mask
 
 <b>VLSM window: </b>
 
-<img src="https://drive.google.com/uc?export=view&id=1PzuNfSFyDJTkHbSkFoBIqSLOWFlngCoU" width="500" /> 
+<img src="https://drive.google.com/uc?export=view&id=1PzuNfSFyDJTkHbSkFoBIqSLOWFlngCoU" width="300" /> 
  
 
 
