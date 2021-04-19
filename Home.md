@@ -10,3 +10,4 @@ Here you can find all you need to know about IPA app
 * ### <code>[How it works](https://github.com/SquirrelPL/IPA/wiki/How-It-Works):</code>
             Here you will find a short and simple description of how the application works
 * ### <code>[Code Overview](https://github.com/SquirrelPL/IPA/wiki/Code-Overview):</code>
+            Code Overview is the Code Overview what else you need?
