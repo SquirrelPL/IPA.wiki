@@ -1,5 +1,5 @@
-= IPA Docs
+# IPA Docs
 
-== <code> 📚 Getting Started</code>
+## <code> 📚 Getting Started</code>
 * [Overview](https://github.com/SquirrelPL/IPA/wiki/Overview)
 * dwa
