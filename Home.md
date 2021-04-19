@@ -1,4 +1,4 @@
-![IPA](https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt =200x200)
+![IPA](https://drive.google.com/uc?export=view&id=1lhcgK3FhMH5clugfK6vyZkK-xqLlJklt =200x)
 # IPA Docs
 
 ## <code> 📚 Getting Started</code>
