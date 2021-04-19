@@ -11,7 +11,7 @@ It's the starting point where you can have 3 rows of inputs:
 and the ckeck box which tells us if we want to use the function VLSM.
 
 * In first line (ip) just write the ip you need to calculate.
-* In second line (mask) you need to fill it with the address you use like for example <code>255.255.255192</code> also you can fill it with simplified address such as <code>/26</code> or just <code>26</code>
+* In second line (mask) you need to fill it with the address you use like for example <code>255.255.255.192</code> also you can fill it with simplified address such as <code>/26</code> or just <code>26</code>
 * In third line just write how many subnets you want or just left it with <code>1</code> if you dont want any subnets
 * Fourth input VLSM is the tool which allows you to calculate odd numbers of subnets
 
