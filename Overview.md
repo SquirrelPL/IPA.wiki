@@ -5,7 +5,7 @@
 
 ### <code>Made by:</code>
 
-* Krzysztof Dutka
+* <b>Krzysztof Dutka</b>
 
 ### <code>Description:</code>
 
