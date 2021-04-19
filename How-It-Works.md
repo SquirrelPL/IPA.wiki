@@ -78,6 +78,9 @@ Everything under<br/>
 /// IPA
 ///
 ```
-these are the settings for the text box where you can enter the ip address we seen in <b><code>[Guide](https://github.com/SquirrelPL/IPA/Guide)</code></b>
+these are the settings for the text box where you can enter the ip address seen in <b><code>[Guide](https://github.com/SquirrelPL/IPA/wiki/Guide)</code></b>
+
+The rest are described in the <b><code>[Code Overview](https://github.com/SquirrelPL/IPA/wiki/Code-Overview)</code></b>
+
 
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
