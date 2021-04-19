@@ -13,3 +13,5 @@ IPA It is an application created by one person in the c# language to allow perso
 ### <code>Tools used:</code>
 * Windows Forms App(.NET Framework 4.7.2)     
 * Language: C#
+
+## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code>
