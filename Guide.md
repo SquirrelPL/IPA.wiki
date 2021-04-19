@@ -15,12 +15,25 @@ and the ckeck box which tells us if we want to use the function VLSM.
 * In third line just write how many subnets you want or just left it with <code>1</code> if you dont want any subnets
 * Fourth input VLSM is the tool which allows you to calculate odd numbers of subnets
 
+## <code>The Output Page:</code>
+
+<img src="https://drive.google.com/uc?export=view&id=1-PJ6JUowlA4iwYhwS_sAcyo8oHzAjBiB" width="500" /> 
+
+
+
+
+
+
+
+
 <b>Lets Talk more about the VLSM function: </b>
 
 We know already what it does but you need to know how to use it.
 Remember that the VLSM Func. was build mainly for even subnets, this does not mean you can't use it other way
 but you have to know that IPA have "secret" function, well, app is ignoring mask whenever VLSM box is checked to
 avoid incorrect subnets, of course in output page on top you will see which mask he chose.
+
+
  
 
 
