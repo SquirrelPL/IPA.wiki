@@ -76,6 +76,8 @@ Here is the Security it is responsible for program to not pass out. Function has
         }
 ```
 ### <code>chceckIP()</code>
+
+<code>chceckIP</code> function is checking if has enough dots, if there are letters and after formating it checks if there are four octets and if value in them has no less then <code>0</code> and no more then <code>255</code>
 ```cs
         public bool chceckIP()
         {
