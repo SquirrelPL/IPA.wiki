@@ -96,7 +96,7 @@ Here is the Security it is responsible for program to not pass out. Function has
                     dotsIP += 1;
                 lastChar = comp;
             }
-            //////////////////Sprawdzanie ip
+            //////////////////
             if (dotsIP == 3 && !isLetter)
             {
                 temporaryIpp = ip.Split('.');
@@ -164,7 +164,7 @@ based on the short one.
                     dotsMask += 1;
                 lastChar = comp;
             }
-            //////////////////Sprawdzanie Maski
+            //////////////////
             if (dotsMask == 3 && !isLetter)
             {
                 lastChar = 'x';
