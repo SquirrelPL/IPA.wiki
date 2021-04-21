@@ -45,7 +45,7 @@ Also this function selects the correct path 1/2, based on VLSM is checked or not
 
 ## <code>Security()</code>
 
-Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>[chceckIP()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckip)</code>, <code>chceckMask()</code>  and <code>chceckSubnet()</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
+Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>[chceckIP()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckip)</code>, <code>[chceckMask()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckMask)</code>  and <code>chceckSubnet()</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
 ```cs
         public bool Security()
         {
@@ -112,6 +112,12 @@ Here is the Security it is responsible for program to not pass out. Function has
                 return false;
         }
 ```
+
+### <code>chceckMask()</code>
+
+It does exactly the same thing as <code>[chceckIP()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckip)</code> with one exception <code>chceckMask()</code> is detecting in what form mask was written,
+in normal way <code>255.255.255.0</code> or in short way <code>/26</code> or <code>26</code> and if it is a short way function is creating "normal way"
+based on the short one.
 
 
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
