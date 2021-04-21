@@ -119,5 +119,69 @@ It does exactly the same thing as <code>[chceckIP()](https://github.com/Squirrel
 in normal way <code>255.255.255.0</code> or in short way <code>/26</code> or <code>26</code> and if it is a short way function is creating "normal way"
 based on the short one.
 
+```cs
+        public bool chceckMask()
+        {
+            bool isLetter = false;
+            temporaryMaks = mask;
+            string temporaryMask = "";
+            string[] octets;
+
+            if (mask.Length == 1 || mask.Length == 2 || mask.Length == 3)
+            {
+                foreach (var comp in temporaryMaks)
+                {
+                    if (comp == '/')
+                        temporaryMaks = temporaryMaks.Remove(0,1);
+                    isLetter = char.IsLetter(comp);
+                }
+
+                if (Convert.ToInt32(temporaryMaks) > 32 || Convert.ToInt32(temporaryMaks) < 1)
+                    return false;
+                for(int i = 0; i<Convert.ToInt32(temporaryMaks); i++)
+                    temporaryMask += "1";
+                for(int i = 0; i<32-Convert.ToInt32(temporaryMaks); i++)
+                    temporaryMask += "0";
+
+                temporaryMask = Regex.Replace(temporaryMask, ".{8}", "$0.");
+                temporaryMask = temporaryMask.Remove(35,1);
+                octets = temporaryMask.Split('.');
+                for (int i = 0; i < 4; i++)
+                    octets[i] = Convert.ToInt32(octets[i], 2).ToString();
+                mask = octets[0] + "." + octets[1] + "." + octets[2] + "." + octets[3];
+                temporaryMaks = mask;
+            }
+            int dotsMask = 0;
+            char lastChar = 'x';
+            int octetChceck = 0;
+            isLetter = false;
+
+            foreach (var comp in temporaryMaks)
+            {
+                if (char.IsLetter(comp))
+                    isLetter = true;
+                if (comp == '.' && lastChar >= 0 || lastChar <= 9)
+                    dotsMask += 1;
+                lastChar = comp;
+            }
+            //////////////////Sprawdzanie Maski
+            if (dotsMask == 3 && !isLetter)
+            {
+                lastChar = 'x';
+                temporaryMakss = mask.Split('.');
+                string binMask = Calc(temporaryMakss[0]) + Calc(temporaryMakss[1]) + Calc(temporaryMakss[2]) + Calc(temporaryMakss[3]);
+                foreach(var comp in binMask)
+                {
+                    if (comp == '1' && lastChar == '0')
+                        return false;
+                    lastChar = comp;
+                }
+                return true;
+            }
+            else
+                return false;
+        }
+```
+
 
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
