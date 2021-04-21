@@ -45,7 +45,7 @@ Also this function selects the correct path 1/2, based on VLSM is checked or not
 
 ## <code>Security()</code>
 
-Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>checkIP()</code>, <code>chceckMask()</code>  and <code>chceckSubnet()</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
+Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>[chceckIP()](https://github.com/SquirrelPL/IPA/wiki)</code>, <code>chceckMask()</code>  and <code>chceckSubnet()</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
 ```cs
         public bool Security()
         {
