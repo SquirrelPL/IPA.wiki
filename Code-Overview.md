@@ -43,5 +43,73 @@ This function is responsible for getting your inputs and passing them to calcula
 
 Also this function selects the correct path 1/2, based on VLSM is checked or not.
 
+## <code>Security()</code>
+
+Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>checkIP()</code>, <code>chceckMask()</code>  and <code>chceckSubnet()</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
+```cs
+        public bool Security()
+        {
+            int sum = 0;
+            if (chceckIP())
+                sum += 1;
+            else
+                IPFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            if (chceckMask())
+                sum += 1;
+            else
+                MaskFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            if (chceckSubnet())
+                sum += 1;
+            else
+                SubnetsFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+
+            if (sum == 3)
+            {
+                IPFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(192)))), ((int)(((byte)(240)))));
+                MaskFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(192)))), ((int)(((byte)(240)))));
+                SubnetsFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(192)))), ((int)(((byte)(240)))));
+                return true;
+            }
+                
+            else
+                return false;
+        }
+```
+### <code>chceckIP()</code>
+```cs
+        public bool chceckIP()
+        {
+            temporaryIp = ip;
+
+            int dotsIP = 0;
+            char lastChar = 'x';
+            int octetChceck = 0;
+            bool isLetter = false;
+
+            foreach (var comp in temporaryIp)
+            {
+                if (char.IsLetter(comp))
+                    isLetter = true;
+                if (comp == '.' && lastChar >= 0 || lastChar <= 9)
+                    dotsIP += 1;
+                lastChar = comp;
+            }
+            //////////////////Sprawdzanie ip
+            if (dotsIP == 3 && !isLetter)
+            {
+                temporaryIpp = ip.Split('.');
+                for (int i = 0; i < 4; i++)
+                    if (Convert.ToInt32(temporaryIpp[i]) >= 0 && Convert.ToInt32(temporaryIpp[i]) <= 255)
+                        octetChceck += 1;
+                if (octetChceck == 4)
+                    return true;
+                else
+                    return false;
+            }
+            else
+                return false;
+        }
+```
+
 
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
