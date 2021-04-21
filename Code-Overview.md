@@ -2,6 +2,7 @@
 
 IPA is composed of many elements such as <code>Security()</code>, <code>Network</code> objects, <code>mashines</code> region and many others which will be discussed here.
 
+## <code>Pass_Click</code>
 The main program starts with pressing the first and only button in the main section which is calling <code>private void Pass_Click(object sender, EventArgs e)</code>
 
 ```cs
