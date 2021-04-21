@@ -20,19 +20,19 @@ The main program starts with pressing the first and only button in the main sect
             {
                 if (VLSMCheckBox.Checked)
                 {
-                    var Vlsm = new Vlsm(ip, mask, subnet, vlsm);
-                    Vlsm.FormClosing += delegate { this.Show(); };
-                    Vlsm.Show();
-                    this.Hide();
+                    var Vlsm = new Vlsm(ip, mask, subnet, vlsm); //creates new VLSM window and gives variable which he took
+                    Vlsm.FormClosing += delegate { this.Show(); }; //is subscibing to event (when window will close)
+                    Vlsm.Show(); //is showing created window
+                    this.Hide(); //is hiding Main window
                 }
                 else
                 {
-                    Output output = new Output(ip, mask, subnet, vlsm, list);
-                    output.Location = this.Location;
-                    output.StartPosition = FormStartPosition.Manual;
-                    output.FormClosing += delegate { this.Show(); };
-                    output.Show();
-                    this.Hide();
+                    Output output = new Output(ip, mask, subnet, vlsm, list); //creates new Output window and gives variable which he took
+                    output.Location = this.Location; //sets the position of the window
+                    output.StartPosition = FormStartPosition.Manual; //sets the starting position of window being set in the manual
+                    output.FormClosing += delegate { this.Show(); }; //is subscibing to event (when window will close)
+                    output.Show(); //is showing created window
+                    this.Hide(); //is hiding Main window
                 }
             }
         }
