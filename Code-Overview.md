@@ -45,7 +45,7 @@ Also this function selects the correct path 1/2, based on VLSM is checked or not
 
 ## <code>Security()</code>
 
-Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>[chceckIP()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckip)</code>, <code>[chceckMask()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckMask)</code>  and <code>chceckSubnet()</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
+Here is the Security it is responsible for program to not pass out. Function has three redirections to <code>[chceckIP()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckip)</code>, <code>[chceckMask()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckMask)</code>  and <code>[chceckSubnet()](https://github.com/SquirrelPL/IPA/wiki/Code-Overview#chceckSubnet)</code> (i know i spelled it all wrong) every redirection is returning us <code>true or false</code> value, like the <code>Security()</code> when ever all of three functions return <code>true</code>
 ```cs
         public bool Security()
         {
@@ -182,6 +182,19 @@ based on the short one.
                 return false;
         }
 ```
+### <code>chceckSubnet()</code>
 
+last of three functions is <code>chceckSubnet()</code> it is a simple function, only what it does is checking if it has a letters
+```cs
+        public bool chceckSubnet()
+        {
+            temporarySubnet = subnet;
+
+            foreach (var comp in temporarySubnet)
+                if (char.IsLetter(comp))
+                    return false;
+            return true;
+        }
+```
 
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
