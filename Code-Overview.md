@@ -203,7 +203,7 @@ last of three functions is <code>chceckSubnet()</code> it is a simple function, 
 
 we will start with <code>CreatePublicData</code>, although this is not the first function, but the first one that has a greater task, all the previous ones are data collection.
 
-# <code>CreatePublicData</code>
+### <code>CreatePublicData</code>
 
 This function is working like packing station. Here is where loop begin which lasts until it calculates all the networks creating a data packet for each one.
 
@@ -234,6 +234,26 @@ This function is working like packing station. Here is where loop begin which la
                     firstTIme = false;
                     AssignData(0);
                 }
+            }
+        }
+```
+To pack everything is function <code>AssignData()</code>
+```cs
+        public void AssignData(int dn)
+        {
+            WhichSubnet.Text = "Subnet: " + (displayNetwork + 1).ToString();
+            NetAddress.Text = network[dn].netAddress1 + "." + network[dn].netAddress2 + "." + network[dn].netAddress3 + "." + network[dn].netAddress4;
+            BroadcastAddressT.Text = network[dn].broadcastAddress1 + "." + network[dn].broadcastAddress2 + "." + network[dn].broadcastAddress3 + "." + network[dn].broadcastAddress4;
+            FirstAddress.Text = network[dn].firstAddress1 + "." + network[dn].firstAddress2 + "." + network[dn].firstAddress3 + "." + network[dn].firstAddress4;
+            LastAddress.Text = network[dn].lastAddress1 + "." + network[dn].lastAddress2 + "." + network[dn].lastAddress3 + "." + network[dn].lastAddress4;
+            Hosts.Text = network[dn].hosts;
+            Class.Text = network[dn].clas;
+            if (!vlsm)
+                SubnetMask.Text = mask + "/" + MaskTable(mask10Octets);
+            else
+            {
+                string[] maskX = { network[dn].mask1, network[dn].mask2, network[dn].mask3, network[dn].mask4 };
+                SubnetMask.Text = network[dn].mask1 + "." + network[dn].mask2 + "." + network[dn].mask3 + "." + network[dn].mask4 + "/" + MaskTable(maskX);
             }
         }
 ```
