@@ -197,4 +197,45 @@ last of three functions is <code>chceckSubnet()</code> it is a simple function, 
         }
 ```
 
+## <code>Output</code>
+
+<code>Output</code> is the biggest class in program, everything is calculated here.
+
+we will start with <code>CreatePublicData</code>, although this is not the first function, but the first one that has a greater task, all the previous ones are data collection.
+
+# <code>CreatePublicData</code>
+
+This function is working like packing station. Here is where loop begin which lasts until it calculates all the networks creating a data packet for each one.
+
+```cs
+        public void CreatePublicData()
+        {
+            
+            for (subnetState = 0; subnetState< Convert.ToInt32(subnet); subnetState++)
+            {
+                if (vlsm)
+                {
+                    mask = SetMask(Convert.ToInt32(vlsmList[subnetState]));
+                    temporaryMask = mask.Split('.');
+                }
+
+                CreateNetAddress();
+                
+                network.Add(new Network(temporaryNetAddress,
+                        temporaryBroadcastAddress,
+                        temporaryFirstAddress,
+                        temporaryLastAddress,
+                        temporaryHosts,
+                        temporaryClass,
+                        temporaryMask, subnetState));
+
+                if (firstTIme == true)
+                {
+                    firstTIme = false;
+                    AssignData(0);
+                }
+            }
+        }
+```
+
 ## <code>[Home](https://github.com/SquirrelPL/IPA/wiki)</code> <img src="https://www.shareicon.net/data/512x512/2016/05/08/761850_arrows_512x512.png" width="25" /> 
